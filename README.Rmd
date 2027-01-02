@@ -20,7 +20,7 @@ knitr::opts_chunk$set(
 [![GitHub](https://img.shields.io/github/v/release/natverse/natverse)](https://github.com/natverse/natverse/releases/)
 [![Docs](https://img.shields.io/badge/docs-100%25-brightgreen.svg)](https://natverse.github.io/natverse/reference/)
 [![R-CMD-check](https://github.com/natverse/natverse/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/natverse/natverse/actions/workflows/R-CMD-check.yaml)
-[![Coveralls test coverage](https://coveralls.io/repos/github/natverse/natverse/badge.svg)](https://coveralls.io/r/natverse/natverse?branch=master)
+[![Codecov test coverage](https://codecov.io/gh/natverse/natverse/graph/badge.svg)](https://app.codecov.io/gh/natverse/natverse)
 <!-- badges: end -->
 
 The natverse package is a wrapper for all of the commonly used NeuroAnatomy 
